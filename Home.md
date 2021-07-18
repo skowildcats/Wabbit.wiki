@@ -27,6 +27,7 @@
     * Tracking and updating layouts so that users permanently change the page when they drag and drop
 
 ## Group Members and Day Breakdown
+  Note that this schedule is INCREDIBLY optimistic. An extra day is added to clean up features but it is highly likely that we don't make it to graphing if we want a completely polished project. Rather spend days 4-5 making a more stable project over trying to add a new feature.
   * Day 1
     * Backend Isaac - User Authentication. Most likely we'll want to track users stats, if Isaac has time to implement stat tracking on the backend in day one that would be incredible but if not we'll delegate this to day 3. We need to finish task CRUD so that the frontend has the ability to test the full functionality and update the layout as necessary.
     * Flex Jon/Kyle - Task/Habit CRUD (Will need to decide whether these are a single model or not)
