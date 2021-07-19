@@ -4,8 +4,8 @@
   Wabbit is a goals and habit tracker that allows users to design their own interfaces and track their productivity and improvement. Wabbit aggregates and quantifies data in realtime to provide realtime feedback for their accomplishments. Because sticking to a habit is particularly challenging in its nascent stages, Wabbit is designed to continuously respond to user actions. Everything from completing tasks, reaching milestones, and successful long term habit adherence will affect the UI whether it be animations, color changes, or more. Because every user has unique aspirations and goals in mind, each user should immediately be presented with tools to customize the interface to fit their needs; each users' page should truly belong to them. Additionally, templates will be presented to users upon initial login to fit their needs with pre-generated layouts; examples include fitness, academics, and career. Furthermore, data and other personal performance metrics will be visualized in a separate 'analytics' or 'statistics' page for each user as they use the app for longer periods of time.
 
 ## Functionality and Features
-  1. User authentication 
-  2. Task create, read, update, destroy functionality.
+  1. Users will be able login/logout
+  2. Users will be able create, read, update, destroy functionality.
     a. Habit CRUD as well. May be able to implement this as a single model however
   3. Interactive UI including drag and drop and ability to customize task boxes
   4. Templates
