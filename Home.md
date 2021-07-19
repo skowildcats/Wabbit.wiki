@@ -5,11 +5,10 @@
 
 ## Functionality and Features
   1. Users will be able login/logout
-  2. Users will be able create, read, update, destroy functionality.
-    a. Habit CRUD as well. May be able to implement this as a single model however
-  3. Interactive UI including drag and drop and ability to customize task boxes
-  4. Templates
-  5. Metrics and data insights/graphs
+  2. Users will be able create, update, and delete tasks.
+  3. Users will view tasks inside an interactive UI including drag and drop.
+  4. Users will be able to create default UI upon login by selecting templates provided by the application.
+  5. Users will be able to view metrics and data insights/graphs on a profile show page.
   6. Bonus Features
      * Task sharing (multiple users can work on the same task for accountability)
      * Further customization (allow users to change colors/animations)
