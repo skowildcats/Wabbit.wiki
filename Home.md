@@ -24,6 +24,3 @@
     * Designing UI layout that is flexible enough to allow customization preserving the look and feel of the website.
     * Learning a library for data visualization D3js or other
     * Tracking and updating layouts so that users permanently change the page when they drag and drop
-
-## About
-  ### User Authentication
